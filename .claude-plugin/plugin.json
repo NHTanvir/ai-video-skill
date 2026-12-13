@@ -1,0 +1,9 @@
+{
+  "name": "ai-video",
+  "version": "0.1.0",
+  "description": "Turns screenshots and a JSON storyboard into MP4 promos with FFmpeg.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/ai-video-skill",
+  "repository": "https://github.com/NHTanvir/ai-video-skill",
+  "license": "MIT"
+}

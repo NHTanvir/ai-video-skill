@@ -1,0 +1,11 @@
+{
+  "size": "landscape",
+  "fps": 30,
+  "background": "#10301F",
+  "shots": [
+    { "title": "See every slow build", "subtitle": "The new dashboard, in ten seconds", "seconds": 2.5 },
+    { "image": "shots/app.png", "motion": "scroll-down", "seconds": 4, "caption": "All runs on one page" },
+    { "image": "shots/app.png", "motion": "zoom-in", "seconds": 3, "transition": "slideleft", "caption": "Grouped by cause: cache, tests or setup" },
+    { "title": "Try it today", "subtitle": "example.com", "seconds": 2, "transition": "circleopen" }
+  ]
+}
