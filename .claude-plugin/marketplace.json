@@ -1,0 +1,7 @@
+{
+  "name": "ai-video-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "ai-video", "source": "./", "description": "Turns screenshots and a JSON storyboard into MP4 promos with FFmpeg.", "version": "0.1.0" }
+  ]
+}
